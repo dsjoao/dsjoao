@@ -10,7 +10,7 @@ systems programming, systems infrastructure, robotics, low level applications an
 - robotics with focus on navigation with Ros2, gazebo and Nav2
 - systems and computation basics (compilers, file systems, CLI tools and such)
 - operational research and optimization
-- learning odin language 
+- learning odin language and getting better at rust, zig and go
 
 # 🔜 next goals:
 - operational systems programming
@@ -18,4 +18,7 @@ systems programming, systems infrastructure, robotics, low level applications an
 - databases
 - web/networks
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### organizations: 
+- member @ LASER - Laboratório de Engenharia de Sistemas e Robótica
+
+
